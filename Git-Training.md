@@ -12,13 +12,21 @@ Git tutorials completed.  No more Octodog!
 
 _Define the following terms in the context of Git (2 lines maximum):_
 _•	Repository_
+
 _•	Commit_
+
 _•	Push_
+
 _•	Branch_
+
 _•	Fork_
+
 _•	Merge_
+
 _•	Clone_
+
 _•	Pull_
+
 _•	Pull request_
 
 Repository; a folder of sorts that contains all of the project files (including documentation) and stores each files revision history.  They can have multiple collaborators and be public or private.
