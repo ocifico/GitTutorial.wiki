@@ -5,7 +5,8 @@ _What is GitHub? When was it created? Why? By who? What similar platforms exist?
 GitHub is a web-based Git repository hosting service.  It permits the documentation of a project’s development, as well as task management and bug reports.  GitHub was created on 8 February 2008 by Tom Preston-Werner, Chris Wanstrath, and PJ Hyett.  Similar platforms to GitHub include SourceForge and BitBucket.  The usage of a platform such as GitHub offers such amenities as access to open-source software projects, as well as access control regarding one’s own projects and a plethora of collaboration features and task management options.  These features allow for effective remote software development among a team of colleagues.
 
 
-_Define the following terms in the context of Git (2 lines maximum):_
+_Define the following terms in the context of Git (2 lines maximum)
+:_
 _•	Repository_
 
 _•	Commit_
